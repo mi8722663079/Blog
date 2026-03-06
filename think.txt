@@ -1,0 +1,26 @@
+1- data base:
+users with id(primary key), username, email, passowrd.
+relation: HAS ([one to many],i.e. every single user has multiple posts)
+posts with id(primary key), title, body, date, creator(user_id foreign key).
+
+=================================
+3- showing posts of corresponding creator:
+
+using a select all on posts to show posts of user[foreign key(brought by select one) will be needed here].
+
+===================================================================
+4- Adding a new post to the corresoponding creator correctly:
+
+using insert to table selecting one specific user to add post to it [foreign key(brought by select one) will be needed here].
+
+=========================================================================================
+5- checking the Authenticity of creator on deleting one of the posts (Authorization):
+
+checking the existance of that creator and the corredpondece between it and that post to delete it correctly
+[select one will be used here].
+
+======================================
+2- login handling:
+email existance, email and password correctly corresopond to each other.
+
+handling using a post form by checking if both password and email exist to one single user in data base (select one).
